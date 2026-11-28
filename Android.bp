@@ -27,6 +27,9 @@ cc_binary {
     }) + select(soong_config_variable("qtipower", "mode_ext_lib"), {
         any @ lib: ["-DMODE_EXT"],
         default: [],
+    }) + select(soong_config_variable("qtipower", "boost_ext_lib"), {
+        any @ lib: ["-DBOOST_EXT"],
+        default: [],
     }) + select(soong_config_variable("qtipower", "set_interactive_ext_lib"), {
         any @ lib: ["-DSET_INTERACTIVE_EXT"],
         default: [],
@@ -80,6 +83,9 @@ cc_binary {
     }),
 
     static_libs: select(soong_config_variable("qtipower", "mode_ext_lib"), {
+        any @ lib: [lib],
+        default: [],
+    }) + select(soong_config_variable("qtipower", "boost_ext_lib"), {
         any @ lib: [lib],
         default: [],
     }) + select(soong_config_variable("qtipower", "set_interactive_ext_lib"), {
