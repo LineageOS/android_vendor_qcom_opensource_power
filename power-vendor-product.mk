@@ -64,4 +64,6 @@ else ifeq ($(TARGET_BOARD_PLATFORM),shikra)
 PRODUCT_COPY_FILES += vendor/qcom/opensource/power/config/shikra/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml
 else ifeq ($(TARGET_BOARD_PLATFORM),hamoa_la)
 PRODUCT_COPY_FILES += vendor/qcom/opensource/power/config/hamoa_la/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml
+else ifeq ($(TARGET_BOARD_PLATFORM),hamoa)
+PRODUCT_COPY_FILES += vendor/qcom/opensource/power/config/hamoa/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml
 endif
